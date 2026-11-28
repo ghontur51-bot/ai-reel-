@@ -1,0 +1,6 @@
+{
+  "name": "OneClick 2D Studio",
+  "description": "100% free one-click workflow that discovers trending Tech & AI topics, writes short-form scripts, renders kinetic 2D vertical videos with AI voiceover, and auto-publishes to YouTube Shorts and Instagram Reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
